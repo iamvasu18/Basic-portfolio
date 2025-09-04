@@ -6,7 +6,7 @@ It highlights my profile, skills, projects, and contact details.
 ---
 
 ## 📸 Preview
-![Portfolio Screenshot](Screenshot 2025-09-04 232729.png)
+![Portfolio Screenshot](https://github.com/iamvasu18/Basic-portfolio/blob/main/Screenshot%202025-09-04%20232729.png?raw=true)
 
 ---
 
@@ -24,4 +24,3 @@ It highlights my profile, skills, projects, and contact details.
 
 ---
 
-## 📂 Project Structure
